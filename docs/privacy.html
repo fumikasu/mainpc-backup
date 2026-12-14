@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>プライバシーポリシー | MAINPC Backup</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:0 6%;max-width:940px;background:#f8faf9;color:#162f36;font:16px/1.9 system-ui,"Yu Gothic",sans-serif}header,nav,footer{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}header,footer{justify-content:space-between;padding:23px 0;border-bottom:1px solid #c9d8d5;font-size:14px}strong{font-size:18px}strong:before{content:"";display:inline-block;width:13px;height:13px;margin-right:10px;background:#007461;border-radius:50%;box-shadow:0 4px #8ecbb8}a{color:#006458;text-underline-offset:4px}nav a[aria-current]{color:#162f36;font-weight:bold;text-decoration-thickness:2px}main{padding:48px 0}h1{font-size:clamp(22px,4.6vw,38px);line-height:1.4;margin:0 0 18px}h2{font-size:19px;margin:28px 0 6px}p{margin:0}main>p{font-size:18px;color:#315660;border-left:3px solid #07816b;padding-left:16px;margin-bottom:40px}footer{border-top:1px solid #c9d8d5;border-bottom:0;color:#486068}
+</style>
+</head>
+<body>
+<header><strong>MAINPC Backup</strong><nav aria-label="ページ"><a href="./">アプリの概要</a><a href="privacy.html" aria-current="page">プライバシーポリシー</a><a href="terms.html">利用規約</a></nav></header>
+<main>
+<h1>プライバシーポリシー</h1>
+<p>MAINPC Backupが扱うデータと、所有者がアクセスや保存期間を管理する方法を説明します。</p>
+<section><h2>取得する情報と目的</h2><p>所有者が選んだローカルファイルとその名前・更新日時などをバックアップと復元に使います。Google Drive APIから容量情報、対象ファイルの識別子・名前・サイズなどのメタデータと暗号化済みの内容を取得し、空き容量の確認、差分保存、世代管理、検査、復元に使います。</p></section>
+<section><h2>権限と保護</h2><p>要求するスコープは <code>drive.file</code> のみです。アプリが作成したファイルと明示的に許可されたファイルを作成・閲覧・更新・削除できます。resticで内容と復元用メタデータを端末上で暗号化し、rcloneで転送します。認証情報はWindowsの保護機能と暗号化設定で端末内に保管します。</p></section>
+<section><h2>保存先と共有</h2><p>保存先は所有者のGoogle Driveです。復元先は所有者の端末です。Googleへの認証・保存に必要な通信を除き、取得したGoogleユーザーデータを第三者に提供せず、販売、広告、AIの学習に利用しません。<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> の限定使用要件に従います。</p></section>
+<section><h2>保存期間と削除</h2><p>バックアップは所有者が設定した保持期間または削除まで保存します。不要な世代はresticで削除し、他の世代で使われないデータを整理します。全廃時は所有者が保存先とごみ箱を確認し、端末上の復元物と認証情報も別途削除します。</p></section>
+<section><h2>アクセスの停止</h2><p>所有者は<a href="https://myaccount.google.com/connections">Googleアカウントの接続管理</a>で許可を取り消せます。取り消しても保存済みのデータは残ります。</p></section>
+<section><h2>サイト閲覧と連絡</h2><p>このサイト独自の解析・入力フォームはありません。配信時のアクセス情報は<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHubのプライバシー声明</a>に従って処理されます。データ管理の連絡先はGoogleの同意画面に表示されるサポート窓口です。</p></section>
+</main>
+<footer>MAINPC Backup <time datetime="2026-12-15">更新日 2026年12月15日</time></footer>
+</body>
+</html>
